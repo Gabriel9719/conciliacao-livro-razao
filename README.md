@@ -53,4 +53,4 @@ A versão usada no trabalho passou por 9 iterações, sempre restrita a fórmula
 Excel (MATCH com curinga, INDEX, COUNTIFS, SUBSTITUTE/TRIM, formatação condicional) · Python (openpyxl, pandas) · LibreOffice headless · pytest · GitHub Actions
 
 ---
-Autor: **Gabriel Antônio Ribeiro**, Analista Financeiro · [LinkedIn](https://www.linkedin.com/in/gabriel-ant%C3%B4nio-ribeiro-017808210)
+Autor: **Gabriel Antônio Ribeiro**, Analista Financeiro · [LinkedIn](https://www.linkedin.com/in/gabriel-antonio-ribeiro)
